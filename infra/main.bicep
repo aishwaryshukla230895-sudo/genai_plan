@@ -67,28 +67,17 @@ param aiFoundryProjectName string = 'ai-project-${environmentName}'
 param aiProjectDeploymentsJson string = '''
 [
   {
-    "name": "gpt-4.1-mini",
-    "model": {
-      "format": "OpenAI",
-      "name": "gpt-4.1-mini"
-    },
-    "sku": {
-      "name": "GlobalStandard",
-      "capacity": 10
-    }
-  },
-  {
     "name": "gpt-4.1",
     "model": {
       "format": "OpenAI",
-      "name": "gpt-4.1"
+      "name": "gpt-5-mini",
+      "version": "2025-08-07"
     },
     "sku": {
       "name": "GlobalStandard",
-      "capacity": 10
+      "capacity": 1
     }
   }
-
 ]
 '''
 
